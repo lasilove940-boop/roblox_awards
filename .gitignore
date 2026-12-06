@@ -3,3 +3,10 @@ config.py
 *.db
 __pycache__/
 *.pyc
+
+# Python
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
